@@ -1,0 +1,28 @@
+/**
+ * Admin Login Styles
+ */
+.login-form .form-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.login-form .form-label svg {
+    color: var(--primary-blue);
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: var(--space-lg);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--bg-tertiary);
+}
+
+.login-footer a {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.login-footer a:hover {
+    color: var(--primary-blue);
+}

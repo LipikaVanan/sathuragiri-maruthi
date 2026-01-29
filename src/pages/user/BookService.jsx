@@ -6,19 +6,22 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
     FaUser, FaPhone, FaCar, FaCalendarAlt, FaCheckCircle,
-    FaCog, FaWrench, FaSnowflake, FaBatteryFull, FaOilCan
+    FaCog, FaWrench, FaSnowflake, FaBatteryFull, FaOilCan, FaEnvelope
 } from 'react-icons/fa';
 import { addBooking, getActiveServices } from '../../services/firestoreService';
+import { useAuth } from '../../contexts/AuthContext';
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import './BookService.css';
 
 const BookService = () => {
     const navigate = useNavigate();
+    const { currentUser, userProfile } = useAuth();
     const [loading, setLoading] = useState(false);
     const [services, setServices] = useState([]);
     const [formData, setFormData] = useState({
         customerName: '',
+        email: '',
         phoneNumber: '',
         vehicleNumber: '',
         vehicleModel: '',
@@ -72,6 +75,18 @@ const BookService = () => {
         const today = new Date().toISOString().split('T')[0];
         document.getElementById('preferredDate')?.setAttribute('min', today);
     }, []);
+
+    // Auto-fill user data when logged in
+    useEffect(() => {
+        if (currentUser) {
+            setFormData(prev => ({
+                ...prev,
+                customerName: userProfile?.displayName || currentUser.displayName || '',
+                email: currentUser.email || '',
+                phoneNumber: userProfile?.phoneNumber || ''
+            }));
+        }
+    }, [currentUser, userProfile]);
 
     const handleChange = (e) => {
         const { name, value } = e.target;

@@ -1,0 +1,172 @@
+/**
+ * Dashboard Styles
+ */
+.dashboard-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    gap: var(--space-md);
+}
+
+.admin-subtitle {
+    color: var(--text-secondary);
+    margin-top: var(--space-xs);
+}
+
+.stats-grid .stat-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-xl);
+}
+
+.dashboard-section .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-md);
+}
+
+.dashboard-section .section-header h2 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.view-all {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--primary-blue);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.view-all:hover {
+    gap: var(--space-sm);
+}
+
+/* Empty State */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2xl);
+    color: var(--text-muted);
+}
+
+.empty-state svg {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-md);
+}
+
+.empty-state.success {
+    color: var(--success);
+}
+
+/* Low Stock */
+.low-stock-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.low-stock-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: rgba(192, 28, 40, 0.1);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--danger);
+}
+
+.stock-icon {
+    color: var(--danger);
+    font-size: 1.25rem;
+}
+
+.stock-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stock-info strong {
+    font-size: 0.95rem;
+}
+
+.stock-qty {
+    font-size: 0.8rem;
+    color: var(--danger);
+}
+
+/* Quick Actions */
+.quick-actions {
+    margin-top: var(--space-xl);
+}
+
+.quick-actions h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-md);
+}
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.action-btn:hover {
+    background: var(--primary-blue);
+    color: var(--text-white);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.action-btn svg {
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .action-buttons {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

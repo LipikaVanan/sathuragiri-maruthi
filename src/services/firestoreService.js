@@ -272,6 +272,21 @@ export const updateBooking = async (id, bookingData) => {
     }
 };
 
+export const getUserBookings = async (userEmail) => {
+    try {
+        const q = query(
+            collection(db, COLLECTIONS.BOOKINGS),
+            where('email', '==', userEmail),
+            orderBy('createdAt', 'desc')
+        );
+        const querySnapshot = await getDocs(q);
+        return querySnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    } catch (error) {
+        console.error('Error getting user bookings:', error);
+        throw error;
+    }
+};
+
 // ==================== INVOICES ====================
 export const getInvoices = async () => {
     try {
