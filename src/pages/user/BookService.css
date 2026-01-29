@@ -1,0 +1,289 @@
+/**
+ * Book Service Page Styles
+ */
+
+.booking-hero {
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+    padding: var(--space-3xl) 0;
+    text-align: center;
+    color: var(--text-white);
+}
+
+.booking-hero h1 {
+    color: var(--text-white);
+    font-size: 2.5rem;
+    margin-bottom: var(--space-sm);
+}
+
+.booking-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Booking Grid */
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: var(--space-xl);
+    align-items: start;
+}
+
+.booking-form-container .card-header {
+    padding: var(--space-lg);
+}
+
+.booking-form {
+    padding: var(--space-lg);
+}
+
+.form-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.form-label svg {
+    color: var(--primary-blue);
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--danger);
+}
+
+.error-text {
+    color: var(--danger);
+    font-size: 0.85rem;
+    margin-top: var(--space-xs);
+    display: block;
+}
+
+/* Services Checkboxes */
+.services-checkboxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
+.service-checkbox {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    border: 2px solid transparent;
+}
+
+.service-checkbox:hover {
+    background: rgba(26, 95, 180, 0.1);
+}
+
+.service-checkbox.selected {
+    background: rgba(26, 95, 180, 0.1);
+    border-color: var(--primary-blue);
+}
+
+.service-checkbox input {
+    display: none;
+}
+
+.checkbox-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.service-name {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.checkbox-content .service-price {
+    font-size: 0.85rem;
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+/* Summary Card */
+.summary-card {
+    position: sticky;
+    top: 100px;
+}
+
+.summary-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.selected-services-list {
+    margin-bottom: var(--space-lg);
+}
+
+.selected-service-item {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--space-sm) 0;
+    border-bottom: 1px dashed var(--bg-tertiary);
+    font-size: 0.95rem;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-md) 0;
+    border-top: 2px solid var(--bg-tertiary);
+    margin-top: var(--space-md);
+}
+
+.total-amount {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.summary-note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.no-services-text {
+    color: var(--text-muted);
+    text-align: center;
+    padding: var(--space-lg) 0;
+}
+
+.summary-info {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--bg-tertiary);
+}
+
+.summary-info h4 {
+    font-size: 1rem;
+    margin-bottom: var(--space-md);
+}
+
+.summary-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.summary-info li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.summary-info li svg {
+    color: var(--success);
+}
+
+/* Success Page */
+.booking-success {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-xl) 0;
+}
+
+.success-card {
+    background: var(--bg-primary);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    max-width: 550px;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--success-light);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--space-lg);
+    color: var(--success);
+    font-size: 2.5rem;
+}
+
+.success-card h2 {
+    margin-bottom: var(--space-sm);
+}
+
+.success-card>p {
+    color: var(--text-secondary);
+    margin-bottom: var(--space-xl);
+}
+
+.booking-details {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-lg);
+    text-align: left;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--space-sm) 0;
+    border-bottom: 1px dashed var(--bg-tertiary);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span {
+    color: var(--text-secondary);
+}
+
+.detail-row strong {
+    color: var(--text-primary);
+}
+
+.success-note {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: var(--space-xl);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .booking-hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .services-checkboxes {
+        grid-template-columns: 1fr;
+    }
+
+    .success-card {
+        padding: var(--space-lg);
+    }
+}

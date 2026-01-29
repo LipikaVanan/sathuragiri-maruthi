@@ -1,0 +1,213 @@
+/**
+ * Services Page Styles
+ */
+
+.services-hero {
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+    padding: var(--space-3xl) 0;
+    text-align: center;
+    color: var(--text-white);
+}
+
+.services-hero h1 {
+    color: var(--text-white);
+    font-size: 2.5rem;
+    margin-bottom: var(--space-sm);
+}
+
+.services-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Filters */
+.services-filters {
+    margin-bottom: var(--space-xl);
+}
+
+.search-box {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto var(--space-lg);
+}
+
+.search-box svg {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.search-box .form-control {
+    padding-left: 45px;
+}
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    justify-content: center;
+}
+
+.category-btn {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-tertiary);
+    border: none;
+    border-radius: var(--radius-full);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.category-btn:hover {
+    background: rgba(26, 95, 180, 0.1);
+    color: var(--primary-blue);
+}
+
+.category-btn.active {
+    background: var(--primary-blue);
+    color: var(--text-white);
+}
+
+/* Services Grid */
+.services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.service-item {
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+}
+
+.service-item:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateX(8px);
+}
+
+.service-item-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-blue-light), var(--primary-blue));
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.service-item-content {
+    flex: 1;
+}
+
+.service-item-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: var(--space-xs);
+}
+
+.service-item-content p {
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+    font-size: 0.95rem;
+}
+
+.service-meta {
+    display: flex;
+    gap: var(--space-lg);
+    align-items: center;
+}
+
+.service-duration {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.service-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: var(--space-3xl);
+    color: var(--text-muted);
+}
+
+.no-results svg {
+    font-size: 3rem;
+    margin-bottom: var(--space-md);
+}
+
+.no-results h3 {
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+}
+
+/* CTA */
+.services-cta {
+    margin-top: var(--space-3xl);
+}
+
+.cta-box {
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    text-align: center;
+    color: var(--text-white);
+}
+
+.cta-box h3 {
+    color: var(--text-white);
+    font-size: 1.75rem;
+    margin-bottom: var(--space-sm);
+}
+
+.cta-box p {
+    opacity: 0.9;
+    margin-bottom: var(--space-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .services-hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .service-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service-meta {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .category-filters {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        padding-bottom: var(--space-sm);
+    }
+
+    .category-btn {
+        white-space: nowrap;
+    }
+}

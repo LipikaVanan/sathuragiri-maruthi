@@ -1,0 +1,39 @@
+/**
+ * Navbar Styles
+ */
+.navbar-logo-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary-blue-light), var(--primary-blue));
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    font-size: 1.5rem;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    text-decoration: none;
+}
+
+.navbar-brand:hover {
+    text-decoration: none;
+}
+
+.navbar-nav li {
+    list-style: none;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand-tagline {
+        display: none;
+    }
+
+    .navbar-brand-name {
+        font-size: 1rem;
+    }
+}
